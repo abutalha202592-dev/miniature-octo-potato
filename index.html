@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO গুরুত্বপূর্ণ মেটা ট্যাগ -->
+    <title>আমার পোর্টফোলিও - গ্রাফিক ডিজাইনার</title>
+    <meta name="description" content="আমার তৈরি PSD, PLP ফাইল এবং সফটওয়্যার ডাউনলোড করুন। আধুনিক ডিজাইন ও ক্রিয়েটিভ ওয়ার্ক দেখুন।">
+    <meta name="keywords" content="PSD ডাউনলোড, PLP ফাইল, গ্রাফিক ডিজাইন, পোর্টফোলিও, ফ্রি ডিজাইন">
+    <meta name="author" content="আপনার নাম">
+    
+    <!-- ফন্ট এবং CSS লিংক -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* ===== স্টাইল শীট ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* ভেরিয়েবল ডিফাইন */
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e40af;
+            --text-color: #1f2937;
+            --light-bg: #f3f4f6;
+            --white: #ffffff;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--text-color);
+        }
+
+        /* ===== নেভিগেশন বার ===== */
+        nav {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-menu a:hover {
+            color: var(--primary-color);
+        }
+
+        /* ===== হোম সেকশন ===== */
+        .home {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: var(--white);
+            padding-top: 60px;
+        }
+
+        .home-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .home h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .home p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        /* ===== পোর্টফোলিও সেকশন ===== */
+        .portfolio {
+            padding: 5rem 2rem;
+            background: var(--light-bg);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: var(--text-color);
+        }
+
+        .portfolio-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .portfolio-card {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .portfolio-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .portfolio-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .portfolio-info {
+            padding: 1.5rem;
+        }
+
+        .portfolio-info h3 {
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+
+        /* ===== ডাউনলোড সেকশন ===== */
+        .downloads {
+            padding: 5rem 2rem;
+            background: var(--white);
+        }
+
+        .download-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .download-category {
+            margin-bottom: 3rem;
+        }
+
+        .category-title {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid var(--primary-color);
+        }
+
+        .download-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .download-item {
+            background: var(--light-bg);
+            border-radius: 8px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .download-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 15px rgba(37, 99, 235, 0.2);
+        }
+
+        .download-item i {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .download-item h3 {
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .download-item p {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: var(--primary-color);
+            color: var(--white);
+            text-decoration: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 5px;
+            transition: background 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .download-btn:hover {
+            background: var(--secondary-color);
+        }
+
+        /* ===== অ্যাবাউট সেকশন ===== */
+        .about {
+            padding: 5rem 2rem;
+            background: var(--light-bg);
+        }
+
+        .about-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 2rem;
+            border: 5px solid var(--primary-color);
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+        }
+
+        .skill-tag {
+            background: var(--primary-color);
+            color: var(--white);
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+        }
+
+        /* ===== কন্টাক্ট সেকশন ===== */
+        .contact {
+            padding: 5rem 2rem;
+            background: var(--white);
+        }
+
+        .contact-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+
+        .submit-btn {
+            background: var(--primary-color);
+            color: var(--white);
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: var(--secondary-color);
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .social-links a {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            transition: color 0.3s;
+        }
+
+        .social-links a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* ===== ফুটার ===== */
+        footer {
+            background: var(--text-color);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem;
+        }
+
+        /* ===== রেসপনসিভ ডিজাইন ===== */
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+            
+            .home h1 {
+                font-size: 2rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .download-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* মোবাইল মেনু */
+        .menu-toggle {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+            
+            .nav-menu.active {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 60px;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                padding: 1rem;
+                box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- নেভিগেশন বার -->
+    <nav>
+        <div class="nav-container">
+            <a href="#home" class="logo">আপনার নাম</a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">হোম</a></li>
+                <li><a href="#portfolio">পোর্টফোলিও</a></li>
+                <li><a href="#downloads">ডাউনলোড</a></li>
+                <li><a href="#about">আমার সম্পর্কে</a></li>
+                <li><a href="#contact">যোগাযোগ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- হোম সেকশন -->
+    <section id="home" class="home">
+        <div class="home-content">
+            <h1>আমি [আপনার নাম]</h1>
+            <h2>একজন গ্রাফিক ডিজাইনার</h2>
+            <p>ক্রিয়েটিভ ডিজাইন, PSD টেমপ্লেট এবং PLP ফাইল তৈরি করি</p>
+            <a href="#portfolio" class="download-btn">আমার কাজ দেখুন</a>
+        </div>
+    </section>
+
+    <!-- পোর্টফোলিও সেকশন -->
+    <section id="portfolio" class="portfolio">
+        <h2 class="section-title">আমার কাজ</h2>
+        <div class="portfolio-grid">
+            <!-- কাজ ১ -->
+            <div class="portfolio-card">
+                <img src="https://via.placeholder.com/300x200" alt="ওয়েবসাইট ডিজাইন" class="portfolio-img">
+                <div class="portfolio-info">
+                    <h3>ওয়েবসাইট ডিজাইন</h3>
+                    <p>একটি আধুনিক ওয়েবসাইটের PSD ডিজাইন</p>
+                    <a href="#" class="download-btn">বিস্তারিত</a>
+                </div>
+            </div>
+            
+            <!-- কাজ ২ -->
+            <div class="portfolio-card">
+                <img src="https://via.placeholder.com/300x200" alt="মোবাইল অ্যাপ" class="portfolio-img">
+                <div class="portfolio-info">
+                    <h3>মোবাইল অ্যাপ UI</h3>
+                    <p>মোবাইল অ্যাপ্লিকেশনের ইউজার ইন্টারফেস ডিজাইন</p>
+                    <a href="#" class="download-btn">বিস্তারিত</a>
+                </div>
+            </div>
+            
+            <!-- কাজ ৩ -->
+            <div class="portfolio-card">
+                <img src="https://via.placeholder.com/300x200" alt="ব্র্যান্ডিং" class="portfolio-img">
+                <div class="portfolio-info">
+                    <h3>ব্র্যান্ডিং</h3>
+                    <p>একটি কোম্পানির জন্য সম্পূর্ণ ব্র্যান্ডিং প্যাকেজ</p>
+                    <a href="#" class="download-btn">বিস্তারিত</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ডাউনলোড সেকশন -->
+    <section id="downloads" class="downloads">
+        <h2 class="section-title">ডাউনলোড</h2>
+        <div class="download-container">
+            
+            <!-- PSD ফাইল ক্যাটাগরি -->
+            <div class="download-category">
+                <h3 class="category-title">PSD ফাইল</h3>
+                <div class="download-grid">
+                    <!-- PSD ১ -->
+                    <div class="download-item">
+                        <i class="fas fa-file-image"></i>
+                        <h3>PSD টেমপ্লেট ১</h3>
+                        <p>ওয়েবসাইট হোম পেজ PSD</p>
+                        <a href="#" class="download-btn" download>
+                            <i class="fas fa-download"></i> ডাউনলোড
+                        </a>
+                    </div>
+                    
+                    <!-- PSD ২ -->
+                    <div class="download-item">
+                        <i class="fas fa-file-image"></i>
+                        <h3>PSD টেমপ্লেট ২</h3>
+                        <p>মোবাইল অ্যাপ UI KIT</p>
+                        <a href="#" class="download-btn" download>
+                            <i class="fas fa-download"></i> ডাউনলোড
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PLP ফাইল ক্যাটাগরি -->
+            <div class="download-category">
+                <h3 class="category-title">PLP ফাইল</h3>
+                <div class="download-grid">
+                    <!-- PLP ১ -->
+                    <div class="download-item">
+                        <i class="fas fa-file-code"></i>
+                        <h3>PLP টেমপ্লেট ১</h3>
+                        <p>PLP প্রজেক্ট ফাইল</p>
+                        <a href="#" class="download-btn" download>
+                            <i class="fas fa-download"></i> ডাউনলোড
+                        </a>
+                    </div>
+                    
+                    <!-- PLP ২ -->
+                    <div class="download-item">
+                        <i class="fas fa-file-code"></i>
+                        <h3>PLP টেমপ্লেট ২</h3>
+                        <p>PLP কম্পোনেন্ট</p>
+                        <a href="#" class="download-btn" download>
+                            <i class="fas fa-download"></i> ডাউনলোড
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- সফটওয়্যার ক্যাটাগরি -->
+            <div class="download-category">
+                <h3 class="category-title">সফটওয়্যার</h3>
+                <div class="download-grid">
+                    <!-- সফটওয়্যার ১ -->
+                    <div class="download-item">
+                        <i class="fas fa-cog"></i>
+                        <h3>ডিজাইন টুল ১</h3>
+                        <p>ছোট ডিজাইন টুল</p>
+                        <a href="#" class="download-btn" download>
+                            <i class="fas fa-download"></i> ডাউনলোড
+                        </a>
+                    </div>
+                    
+                    <!-- সফটওয়্যার ২ -->
+                    <div class="download-item">
+                        <i class="fas fa-cog"></i>
+                        <h3>পিএলপি কনভার্টার</h3>
+                        <p>PLP ফাইল কনভার্টার সফটওয়্যার</p>
+                        <a href="#" class="download-btn" download>
+                            <i class="fas fa-download"></i> ডাউনলোড
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- অ্যাবাউট সেকশন -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <img src="https://via.placeholder.com/200" alt="আমার ছবি" class="about-img">
+            <h2 class="section-title">আমার সম্পর্কে</h2>
+            <p class="about-text">
+                আমি [আপনার নাম], ৫ বছরের অভিজ্ঞতা সম্পন্ন একজন গ্রাফিক ডিজাইনার। 
+                আমি আধুনিক এবং ইউজার-ফ্রেন্ডলি ডিজাইন তৈরি করতে ভালোবাসি। 
+                PSD, PLP ফাইল এবং বিভিন্ন ডিজাইন টুলস নিয়ে কাজ করতে পারদর্শী।
+            </p>
+            
+            <div class="skills">
+                <span class="skill-tag">ফটোশপ</span>
+                <span class="skill-tag">ইলাস্ট্রেটর</span>
+                <span class="skill-tag">PLP</span>
+                <span class="skill-tag">UI/UX ডিজাইন</span>
+                <span class="skill-tag">ব্র্যান্ডিং</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- কন্টাক্ট সেকশন -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">যোগাযোগ করুন</h2>
+        <div class="contact-container">
+            <form class="contact-form" action="#" method="POST">
+                <div class="form-group">
+                    <input type="text" placeholder="আপনার নাম" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="আপনার ইমেইল" required>
+                </div>
+                <div class="form-group">
+                    <textarea rows="5" placeholder="আপনার বার্তা" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">বার্তা পাঠান</button>
+            </form>
+            
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-behance"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ফুটার -->
+    <footer>
+        <p>&copy; ২০২৪ - আপনার নাম | সর্বস্বত্ব সংরক্ষিত</p>
+    </footer>
+
+    <!-- জাভাস্ক্রিপ্ট -->
+    <script>
+        // মোবাইল মেনু টগল
+        function toggleMenu() {
+            var menu = document.getElementById("navMenu");
+            menu.classList.toggle("active");
+        }
+
+        // স্মুথ স্ক্রোলিং
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // মোবাইল মেনু বন্ধ করা
+                    document.getElementById("navMenu").classList.remove("active");
+                }
+            });
+        });
+
+        // স্ক্রোল এ নেভিগেশন হাইলাইট
+        window.addEventListener('scroll', function() {
+            let sections = document.querySelectorAll('section');
+            let navLinks = document.querySelectorAll('.nav-menu a');
+            
+            sections.forEach(section => {
+                let top = section.offsetTop - 100;
+                let bottom = top + section.offsetHeight;
+                let scroll = window.scrollY;
+                
+                if (scroll >= top && scroll < bottom) {
+                    navLinks.forEach(link => {
+                        link.style.color = '#1f2937';
+                        if (link.getAttribute('href') === '#' + section.getAttribute('id')) {
+                            link.style.color = '#2563eb';
+                        }
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
